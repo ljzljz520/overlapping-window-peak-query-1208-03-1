@@ -1,0 +1,2132 @@
+{
+  "name": "pressure-waveform-16m",
+  "n_samples": 16000000,
+  "dtype": "float32",
+  "bytes_per_sample": 4,
+  "seed": 20261208,
+  "generator": "tools/generate_track.py",
+  "track_file": "data/pressure_f32.bin",
+  "n_plateaus": 64,
+  "n_spike_pairs": 160,
+  "n_negative_zones": 40,
+  "plateaus": [
+    {
+      "start": 202225,
+      "end": 202258,
+      "width": 33,
+      "value": -88.25,
+      "value_bits": 3266347008,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 440832,
+      "end": 442218,
+      "width": 1386,
+      "value": -47.5,
+      "value_bits": 3258843136,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 685861,
+      "end": 686814,
+      "width": 953,
+      "value": -12.0,
+      "value_bits": 3242196992,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 931453,
+      "end": 935302,
+      "width": 3849,
+      "value": -3.125,
+      "value_bits": 3225944064,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 1174905,
+      "end": 1179001,
+      "width": 4096,
+      "value": 0.0,
+      "value_bits": 0,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 1420148,
+      "end": 1420920,
+      "width": 772,
+      "value": 0.0,
+      "value_bits": 0,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 1661705,
+      "end": 1664267,
+      "width": 2562,
+      "value": 7.5,
+      "value_bits": 1089470464,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 1908492,
+      "end": 1911807,
+      "width": 3315,
+      "value": 23.0,
+      "value_bits": 1102577664,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 2150735,
+      "end": 2150767,
+      "width": 32,
+      "value": 41.25,
+      "value_bits": 1109721088,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 2392914,
+      "end": 2393159,
+      "width": 245,
+      "value": 64.0,
+      "value_bits": 1115684864,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 2638731,
+      "end": 2642827,
+      "width": 4096,
+      "value": 91.5,
+      "value_bits": 1119289344,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 2882540,
+      "end": 2882667,
+      "width": 127,
+      "value": 120.0,
+      "value_bits": 1123024896,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 3127158,
+      "end": 3129205,
+      "width": 2047,
+      "value": -64.0,
+      "value_bits": 3263168512,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 3366290,
+      "end": 3367314,
+      "width": 1024,
+      "value": 15.625,
+      "value_bits": 1098514432,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 3613001,
+      "end": 3613065,
+      "width": 64,
+      "value": -88.25,
+      "value_bits": 3266347008,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 3856103,
+      "end": 3856134,
+      "width": 31,
+      "value": -47.5,
+      "value_bits": 3258843136,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 4100593,
+      "end": 4102642,
+      "width": 2049,
+      "value": -12.0,
+      "value_bits": 3242196992,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 4343827,
+      "end": 4346104,
+      "width": 2277,
+      "value": -3.125,
+      "value_bits": 3225944064,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 4589170,
+      "end": 4590454,
+      "width": 1284,
+      "value": 0.0,
+      "value_bits": 0,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 4833427,
+      "end": 4835371,
+      "width": 1944,
+      "value": 0.0,
+      "value_bits": 0,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 5074642,
+      "end": 5076116,
+      "width": 1474,
+      "value": 7.5,
+      "value_bits": 1089470464,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 5320266,
+      "end": 5321662,
+      "width": 1396,
+      "value": 23.0,
+      "value_bits": 1102577664,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 5559692,
+      "end": 5560204,
+      "width": 512,
+      "value": 41.25,
+      "value_bits": 1109721088,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 5804117,
+      "end": 5805213,
+      "width": 1096,
+      "value": 64.0,
+      "value_bits": 1115684864,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 6049890,
+      "end": 6053694,
+      "width": 3804,
+      "value": 91.5,
+      "value_bits": 1119289344,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 6294107,
+      "end": 6295069,
+      "width": 962,
+      "value": 120.0,
+      "value_bits": 1123024896,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 6539443,
+      "end": 6540386,
+      "width": 943,
+      "value": -64.0,
+      "value_bits": 3263168512,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 6780890,
+      "end": 6783495,
+      "width": 2605,
+      "value": 15.625,
+      "value_bits": 1098514432,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 7023417,
+      "end": 7026833,
+      "width": 3416,
+      "value": -88.25,
+      "value_bits": 3266347008,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 7266756,
+      "end": 7267063,
+      "width": 307,
+      "value": -47.5,
+      "value_bits": 3258843136,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 7515040,
+      "end": 7515169,
+      "width": 129,
+      "value": -12.0,
+      "value_bits": 3242196992,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 7753884,
+      "end": 7754615,
+      "width": 731,
+      "value": -3.125,
+      "value_bits": 3225944064,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 7999819,
+      "end": 7999882,
+      "width": 63,
+      "value": 0.0,
+      "value_bits": 0,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 8242576,
+      "end": 8243214,
+      "width": 638,
+      "value": 0.0,
+      "value_bits": 0,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 8490086,
+      "end": 8490597,
+      "width": 511,
+      "value": 7.5,
+      "value_bits": 1089470464,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 8733334,
+      "end": 8734739,
+      "width": 1405,
+      "value": 23.0,
+      "value_bits": 1102577664,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 8974916,
+      "end": 8974981,
+      "width": 65,
+      "value": 41.25,
+      "value_bits": 1109721088,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 9220519,
+      "end": 9223616,
+      "width": 3097,
+      "value": 64.0,
+      "value_bits": 1115684864,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 9461934,
+      "end": 9462959,
+      "width": 1025,
+      "value": 91.5,
+      "value_bits": 1119289344,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 9706217,
+      "end": 9706235,
+      "width": 18,
+      "value": 120.0,
+      "value_bits": 1123024896,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 9947497,
+      "end": 9947753,
+      "width": 256,
+      "value": -64.0,
+      "value_bits": 3263168512,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 10196659,
+      "end": 10198707,
+      "width": 2048,
+      "value": 15.625,
+      "value_bits": 1098514432,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 10436770,
+      "end": 10438717,
+      "width": 1947,
+      "value": -88.25,
+      "value_bits": 3266347008,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 10680164,
+      "end": 10681187,
+      "width": 1023,
+      "value": -47.5,
+      "value_bits": 3258843136,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 10926768,
+      "end": 10928727,
+      "width": 1959,
+      "value": -12.0,
+      "value_bits": 3242196992,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 11169084,
+      "end": 11169212,
+      "width": 128,
+      "value": -3.125,
+      "value_bits": 3225944064,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 11409553,
+      "end": 11413379,
+      "width": 3826,
+      "value": 0.0,
+      "value_bits": 0,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 11658969,
+      "end": 11663064,
+      "width": 4095,
+      "value": 0.0,
+      "value_bits": 0,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 11901326,
+      "end": 11904679,
+      "width": 3353,
+      "value": 7.5,
+      "value_bits": 1089470464,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 12143060,
+      "end": 12145411,
+      "width": 2351,
+      "value": 23.0,
+      "value_bits": 1102577664,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 12388288,
+      "end": 12390982,
+      "width": 2694,
+      "value": 41.25,
+      "value_bits": 1109721088,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 12633846,
+      "end": 12634101,
+      "width": 255,
+      "value": 64.0,
+      "value_bits": 1115684864,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 12872455,
+      "end": 12874174,
+      "width": 1719,
+      "value": 91.5,
+      "value_bits": 1119289344,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 13121111,
+      "end": 13122828,
+      "width": 1717,
+      "value": 120.0,
+      "value_bits": 1123024896,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 13361166,
+      "end": 13362556,
+      "width": 1390,
+      "value": -64.0,
+      "value_bits": 3263168512,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 13607408,
+      "end": 13607425,
+      "width": 17,
+      "value": 15.625,
+      "value_bits": 1098514432,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 13847632,
+      "end": 13848267,
+      "width": 635,
+      "value": -88.25,
+      "value_bits": 3266347008,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 14094963,
+      "end": 14098216,
+      "width": 3253,
+      "value": -47.5,
+      "value_bits": 3258843136,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 14338619,
+      "end": 14341266,
+      "width": 2647,
+      "value": -12.0,
+      "value_bits": 3242196992,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 14578416,
+      "end": 14581513,
+      "width": 3097,
+      "value": -3.125,
+      "value_bits": 3225944064,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 14823723,
+      "end": 14824236,
+      "width": 513,
+      "value": 0.0,
+      "value_bits": 0,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 15070665,
+      "end": 15073846,
+      "width": 3181,
+      "value": 0.0,
+      "value_bits": 0,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 15312545,
+      "end": 15312802,
+      "width": 257,
+      "value": 7.5,
+      "value_bits": 1089470464,
+      "kind": "constant_plateau"
+    },
+    {
+      "start": 15554582,
+      "end": 15555782,
+      "width": 1200,
+      "value": 23.0,
+      "value_bits": 1102577664,
+      "kind": "constant_plateau"
+    }
+  ],
+  "spike_pairs": [
+    {
+      "p1": 77906,
+      "p2": 79101,
+      "separation": 1195,
+      "value": 180.0,
+      "value_bits": 1127481344,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 182328,
+      "p2": 182426,
+      "separation": 98,
+      "value": 184.0,
+      "value_bits": 1127743488,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 280376,
+      "p2": 281153,
+      "separation": 777,
+      "value": 188.0,
+      "value_bits": 1128005632,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 377875,
+      "p2": 378810,
+      "separation": 935,
+      "value": 192.0,
+      "value_bits": 1128267776,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 472226,
+      "p2": 474474,
+      "separation": 2248,
+      "value": 196.0,
+      "value_bits": 1128529920,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 571847,
+      "p2": 572150,
+      "separation": 303,
+      "value": 200.0,
+      "value_bits": 1128792064,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 670137,
+      "p2": 672715,
+      "separation": 2578,
+      "value": 204.0,
+      "value_bits": 1129054208,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 768376,
+      "p2": 770612,
+      "separation": 2236,
+      "value": 208.0,
+      "value_bits": 1129316352,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 867778,
+      "p2": 870715,
+      "separation": 2937,
+      "value": 212.0,
+      "value_bits": 1129578496,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 969265,
+      "p2": 971309,
+      "separation": 2044,
+      "value": 216.0,
+      "value_bits": 1129840640,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 1070447,
+      "p2": 1070859,
+      "separation": 412,
+      "value": 220.0,
+      "value_bits": 1130102784,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 1165827,
+      "p2": 1166718,
+      "separation": 891,
+      "value": 224.0,
+      "value_bits": 1130364928,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 1264949,
+      "p2": 1265521,
+      "separation": 572,
+      "value": 228.0,
+      "value_bits": 1130627072,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 1364795,
+      "p2": 1367240,
+      "separation": 2445,
+      "value": 232.0,
+      "value_bits": 1130889216,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 1459798,
+      "p2": 1461728,
+      "separation": 1930,
+      "value": 236.0,
+      "value_bits": 1131151360,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 1558503,
+      "p2": 1558736,
+      "separation": 233,
+      "value": 240.0,
+      "value_bits": 1131413504,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 1666027,
+      "p2": 1669064,
+      "separation": 3037,
+      "value": 244.0,
+      "value_bits": 1131675648,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 1761083,
+      "p2": 1763782,
+      "separation": 2699,
+      "value": 248.0,
+      "value_bits": 1131937792,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 1861044,
+      "p2": 1862914,
+      "separation": 1870,
+      "value": 252.0,
+      "value_bits": 1132199936,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 1958216,
+      "p2": 1958616,
+      "separation": 400,
+      "value": 256.0,
+      "value_bits": 1132462080,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 2057830,
+      "p2": 2060791,
+      "separation": 2961,
+      "value": 260.0,
+      "value_bits": 1132593152,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 2155441,
+      "p2": 2157957,
+      "separation": 2516,
+      "value": 264.0,
+      "value_bits": 1132724224,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 2249884,
+      "p2": 2250868,
+      "separation": 984,
+      "value": 268.0,
+      "value_bits": 1132855296,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 2349906,
+      "p2": 2352428,
+      "separation": 2522,
+      "value": 272.0,
+      "value_bits": 1132986368,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 2451613,
+      "p2": 2452024,
+      "separation": 411,
+      "value": 276.0,
+      "value_bits": 1133117440,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 2546043,
+      "p2": 2549354,
+      "separation": 3311,
+      "value": 280.0,
+      "value_bits": 1133248512,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 2645924,
+      "p2": 2646927,
+      "separation": 1003,
+      "value": 284.0,
+      "value_bits": 1133379584,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 2745808,
+      "p2": 2749254,
+      "separation": 3446,
+      "value": 288.0,
+      "value_bits": 1133510656,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 2846156,
+      "p2": 2849695,
+      "separation": 3539,
+      "value": 292.0,
+      "value_bits": 1133641728,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 2943319,
+      "p2": 2945054,
+      "separation": 1735,
+      "value": 296.0,
+      "value_bits": 1133772800,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 3043680,
+      "p2": 3044076,
+      "separation": 396,
+      "value": 300.0,
+      "value_bits": 1133903872,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 3137791,
+      "p2": 3140673,
+      "separation": 2882,
+      "value": 304.0,
+      "value_bits": 1134034944,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 3237143,
+      "p2": 3239705,
+      "separation": 2562,
+      "value": 308.0,
+      "value_bits": 1134166016,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 3338520,
+      "p2": 3340786,
+      "separation": 2266,
+      "value": 312.0,
+      "value_bits": 1134297088,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 3439763,
+      "p2": 3440667,
+      "separation": 904,
+      "value": 316.0,
+      "value_bits": 1134428160,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 3532403,
+      "p2": 3534109,
+      "separation": 1706,
+      "value": 320.0,
+      "value_bits": 1134559232,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 3636488,
+      "p2": 3636623,
+      "separation": 135,
+      "value": 324.0,
+      "value_bits": 1134690304,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 3732774,
+      "p2": 3735861,
+      "separation": 3087,
+      "value": 328.0,
+      "value_bits": 1134821376,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 3831819,
+      "p2": 3834742,
+      "separation": 2923,
+      "value": 332.0,
+      "value_bits": 1134952448,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 3931087,
+      "p2": 3932349,
+      "separation": 1262,
+      "value": 336.0,
+      "value_bits": 1135083520,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 4028815,
+      "p2": 4030386,
+      "separation": 1571,
+      "value": 340.0,
+      "value_bits": 1135214592,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 4125957,
+      "p2": 4127837,
+      "separation": 1880,
+      "value": 344.0,
+      "value_bits": 1135345664,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 4228990,
+      "p2": 4230776,
+      "separation": 1786,
+      "value": 348.0,
+      "value_bits": 1135476736,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 4330146,
+      "p2": 4333173,
+      "separation": 3027,
+      "value": 352.0,
+      "value_bits": 1135607808,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 4421705,
+      "p2": 4425215,
+      "separation": 3510,
+      "value": 356.0,
+      "value_bits": 1135738880,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 4524768,
+      "p2": 4527885,
+      "separation": 3117,
+      "value": 360.0,
+      "value_bits": 1135869952,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 4625951,
+      "p2": 4626764,
+      "separation": 813,
+      "value": 364.0,
+      "value_bits": 1136001024,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 4720559,
+      "p2": 4724072,
+      "separation": 3513,
+      "value": 368.0,
+      "value_bits": 1136132096,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 4816892,
+      "p2": 4817864,
+      "separation": 972,
+      "value": 372.0,
+      "value_bits": 1136263168,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 4916236,
+      "p2": 4917067,
+      "separation": 831,
+      "value": 376.0,
+      "value_bits": 1136394240,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 5016893,
+      "p2": 5017172,
+      "separation": 279,
+      "value": 180.0,
+      "value_bits": 1127481344,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 5117881,
+      "p2": 5119292,
+      "separation": 1411,
+      "value": 184.0,
+      "value_bits": 1127743488,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 5216511,
+      "p2": 5217229,
+      "separation": 718,
+      "value": 188.0,
+      "value_bits": 1128005632,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 5322537,
+      "p2": 5326102,
+      "separation": 3565,
+      "value": 192.0,
+      "value_bits": 1128267776,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 5414125,
+      "p2": 5416900,
+      "separation": 2775,
+      "value": 196.0,
+      "value_bits": 1128529920,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 5514113,
+      "p2": 5515710,
+      "separation": 1597,
+      "value": 200.0,
+      "value_bits": 1128792064,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 5609845,
+      "p2": 5611854,
+      "separation": 2009,
+      "value": 204.0,
+      "value_bits": 1129054208,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 5710158,
+      "p2": 5712663,
+      "separation": 2505,
+      "value": 208.0,
+      "value_bits": 1129316352,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 5808903,
+      "p2": 5809251,
+      "separation": 348,
+      "value": 212.0,
+      "value_bits": 1129578496,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 5905557,
+      "p2": 5907104,
+      "separation": 1547,
+      "value": 216.0,
+      "value_bits": 1129840640,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 6004645,
+      "p2": 6005420,
+      "separation": 775,
+      "value": 220.0,
+      "value_bits": 1130102784,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 6107273,
+      "p2": 6108682,
+      "separation": 1409,
+      "value": 224.0,
+      "value_bits": 1130364928,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 6199204,
+      "p2": 6201745,
+      "separation": 2541,
+      "value": 228.0,
+      "value_bits": 1130627072,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 6304463,
+      "p2": 6307215,
+      "separation": 2752,
+      "value": 232.0,
+      "value_bits": 1130889216,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 6402212,
+      "p2": 6405532,
+      "separation": 3320,
+      "value": 236.0,
+      "value_bits": 1131151360,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 6495738,
+      "p2": 6496250,
+      "separation": 512,
+      "value": 240.0,
+      "value_bits": 1131413504,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 6601263,
+      "p2": 6601984,
+      "separation": 721,
+      "value": 244.0,
+      "value_bits": 1131675648,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 6697120,
+      "p2": 6697433,
+      "separation": 313,
+      "value": 248.0,
+      "value_bits": 1131937792,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 6791494,
+      "p2": 6794643,
+      "separation": 3149,
+      "value": 252.0,
+      "value_bits": 1132199936,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 6890307,
+      "p2": 6893222,
+      "separation": 2915,
+      "value": 256.0,
+      "value_bits": 1132462080,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 6992911,
+      "p2": 6995889,
+      "separation": 2978,
+      "value": 260.0,
+      "value_bits": 1132593152,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 7094179,
+      "p2": 7096931,
+      "separation": 2752,
+      "value": 264.0,
+      "value_bits": 1132724224,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 7186436,
+      "p2": 7188582,
+      "separation": 2146,
+      "value": 268.0,
+      "value_bits": 1132855296,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 7286156,
+      "p2": 7286354,
+      "separation": 198,
+      "value": 272.0,
+      "value_bits": 1132986368,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 7385853,
+      "p2": 7388735,
+      "separation": 2882,
+      "value": 276.0,
+      "value_bits": 1133117440,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 7490036,
+      "p2": 7491898,
+      "separation": 1862,
+      "value": 280.0,
+      "value_bits": 1133248512,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 7581330,
+      "p2": 7581543,
+      "separation": 213,
+      "value": 284.0,
+      "value_bits": 1133379584,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 7682766,
+      "p2": 7685297,
+      "separation": 2531,
+      "value": 288.0,
+      "value_bits": 1133510656,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 7780071,
+      "p2": 7781398,
+      "separation": 1327,
+      "value": 292.0,
+      "value_bits": 1133641728,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 7882270,
+      "p2": 7884485,
+      "separation": 2215,
+      "value": 296.0,
+      "value_bits": 1133772800,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 7977248,
+      "p2": 7980200,
+      "separation": 2952,
+      "value": 300.0,
+      "value_bits": 1133903872,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 8076673,
+      "p2": 8079205,
+      "separation": 2532,
+      "value": 304.0,
+      "value_bits": 1134034944,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 8178811,
+      "p2": 8180384,
+      "separation": 1573,
+      "value": 308.0,
+      "value_bits": 1134166016,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 8279974,
+      "p2": 8282130,
+      "separation": 2156,
+      "value": 312.0,
+      "value_bits": 1134297088,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 8371981,
+      "p2": 8375243,
+      "separation": 3262,
+      "value": 316.0,
+      "value_bits": 1134428160,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 8470112,
+      "p2": 8471561,
+      "separation": 1449,
+      "value": 320.0,
+      "value_bits": 1134559232,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 8569491,
+      "p2": 8570632,
+      "separation": 1141,
+      "value": 324.0,
+      "value_bits": 1134690304,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 8674858,
+      "p2": 8677032,
+      "separation": 2174,
+      "value": 328.0,
+      "value_bits": 1134821376,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 8772381,
+      "p2": 8773519,
+      "separation": 1138,
+      "value": 332.0,
+      "value_bits": 1134952448,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 8866187,
+      "p2": 8866358,
+      "separation": 171,
+      "value": 336.0,
+      "value_bits": 1135083520,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 8970840,
+      "p2": 8972020,
+      "separation": 1180,
+      "value": 340.0,
+      "value_bits": 1135214592,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 9065629,
+      "p2": 9066772,
+      "separation": 1143,
+      "value": 344.0,
+      "value_bits": 1135345664,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 9164402,
+      "p2": 9164900,
+      "separation": 498,
+      "value": 348.0,
+      "value_bits": 1135476736,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 9264592,
+      "p2": 9265725,
+      "separation": 1133,
+      "value": 352.0,
+      "value_bits": 1135607808,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 9360011,
+      "p2": 9361248,
+      "separation": 1237,
+      "value": 356.0,
+      "value_bits": 1135738880,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 9465555,
+      "p2": 9467800,
+      "separation": 2245,
+      "value": 360.0,
+      "value_bits": 1135869952,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 9558442,
+      "p2": 9561636,
+      "separation": 3194,
+      "value": 364.0,
+      "value_bits": 1136001024,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 9660332,
+      "p2": 9663119,
+      "separation": 2787,
+      "value": 368.0,
+      "value_bits": 1136132096,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 9760378,
+      "p2": 9763820,
+      "separation": 3442,
+      "value": 372.0,
+      "value_bits": 1136263168,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 9854448,
+      "p2": 9856967,
+      "separation": 2519,
+      "value": 376.0,
+      "value_bits": 1136394240,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 9954919,
+      "p2": 9956672,
+      "separation": 1753,
+      "value": 180.0,
+      "value_bits": 1127481344,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 10056721,
+      "p2": 10058197,
+      "separation": 1476,
+      "value": 184.0,
+      "value_bits": 1127743488,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 10151996,
+      "p2": 10152127,
+      "separation": 131,
+      "value": 188.0,
+      "value_bits": 1128005632,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 10249495,
+      "p2": 10250156,
+      "separation": 661,
+      "value": 192.0,
+      "value_bits": 1128267776,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 10350900,
+      "p2": 10353803,
+      "separation": 2903,
+      "value": 196.0,
+      "value_bits": 1128529920,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 10446869,
+      "p2": 10447379,
+      "separation": 510,
+      "value": 200.0,
+      "value_bits": 1128792064,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 10549448,
+      "p2": 10552705,
+      "separation": 3257,
+      "value": 204.0,
+      "value_bits": 1129054208,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 10646207,
+      "p2": 10646791,
+      "separation": 584,
+      "value": 208.0,
+      "value_bits": 1129316352,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 10744287,
+      "p2": 10745115,
+      "separation": 828,
+      "value": 212.0,
+      "value_bits": 1129578496,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 10840915,
+      "p2": 10842930,
+      "separation": 2015,
+      "value": 216.0,
+      "value_bits": 1129840640,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 10942277,
+      "p2": 10943568,
+      "separation": 1291,
+      "value": 220.0,
+      "value_bits": 1130102784,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 11042000,
+      "p2": 11042322,
+      "separation": 322,
+      "value": 224.0,
+      "value_bits": 1130364928,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 11140925,
+      "p2": 11142348,
+      "separation": 1423,
+      "value": 228.0,
+      "value_bits": 1130627072,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 11239812,
+      "p2": 11241888,
+      "separation": 2076,
+      "value": 232.0,
+      "value_bits": 1130889216,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 11340702,
+      "p2": 11343444,
+      "separation": 2742,
+      "value": 236.0,
+      "value_bits": 1131151360,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 11439627,
+      "p2": 11441702,
+      "separation": 2075,
+      "value": 240.0,
+      "value_bits": 1131413504,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 11535600,
+      "p2": 11536848,
+      "separation": 1248,
+      "value": 244.0,
+      "value_bits": 1131675648,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 11631100,
+      "p2": 11631270,
+      "separation": 170,
+      "value": 248.0,
+      "value_bits": 1131937792,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 11732737,
+      "p2": 11733527,
+      "separation": 790,
+      "value": 252.0,
+      "value_bits": 1132199936,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 11833558,
+      "p2": 11835936,
+      "separation": 2378,
+      "value": 256.0,
+      "value_bits": 1132462080,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 11928355,
+      "p2": 11929623,
+      "separation": 1268,
+      "value": 260.0,
+      "value_bits": 1132593152,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 12031911,
+      "p2": 12032214,
+      "separation": 303,
+      "value": 264.0,
+      "value_bits": 1132724224,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 12130867,
+      "p2": 12131816,
+      "separation": 949,
+      "value": 268.0,
+      "value_bits": 1132855296,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 12222738,
+      "p2": 12224261,
+      "separation": 1523,
+      "value": 272.0,
+      "value_bits": 1132986368,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 12326354,
+      "p2": 12328688,
+      "separation": 2334,
+      "value": 276.0,
+      "value_bits": 1133117440,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 12426769,
+      "p2": 12427884,
+      "separation": 1115,
+      "value": 280.0,
+      "value_bits": 1133248512,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 12526192,
+      "p2": 12529746,
+      "separation": 3554,
+      "value": 284.0,
+      "value_bits": 1133379584,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 12619110,
+      "p2": 12619826,
+      "separation": 716,
+      "value": 288.0,
+      "value_bits": 1133510656,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 12723095,
+      "p2": 12724567,
+      "separation": 1472,
+      "value": 292.0,
+      "value_bits": 1133641728,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 12819353,
+      "p2": 12821384,
+      "separation": 2031,
+      "value": 296.0,
+      "value_bits": 1133772800,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 12920405,
+      "p2": 12922487,
+      "separation": 2082,
+      "value": 300.0,
+      "value_bits": 1133903872,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 13016222,
+      "p2": 13017981,
+      "separation": 1759,
+      "value": 304.0,
+      "value_bits": 1134034944,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 13115109,
+      "p2": 13118113,
+      "separation": 3004,
+      "value": 308.0,
+      "value_bits": 1134166016,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 13210229,
+      "p2": 13213708,
+      "separation": 3479,
+      "value": 312.0,
+      "value_bits": 1134297088,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 13316217,
+      "p2": 13319761,
+      "separation": 3544,
+      "value": 316.0,
+      "value_bits": 1134428160,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 13413672,
+      "p2": 13414840,
+      "separation": 1168,
+      "value": 320.0,
+      "value_bits": 1134559232,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 13512416,
+      "p2": 13513637,
+      "separation": 1221,
+      "value": 324.0,
+      "value_bits": 1134690304,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 13609532,
+      "p2": 13611134,
+      "separation": 1602,
+      "value": 328.0,
+      "value_bits": 1134821376,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 13706945,
+      "p2": 13709911,
+      "separation": 2966,
+      "value": 332.0,
+      "value_bits": 1134952448,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 13802689,
+      "p2": 13803247,
+      "separation": 558,
+      "value": 336.0,
+      "value_bits": 1135083520,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 13907535,
+      "p2": 13910126,
+      "separation": 2591,
+      "value": 340.0,
+      "value_bits": 1135214592,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 14000050,
+      "p2": 14003457,
+      "separation": 3407,
+      "value": 344.0,
+      "value_bits": 1135345664,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 14103523,
+      "p2": 14104922,
+      "separation": 1399,
+      "value": 348.0,
+      "value_bits": 1135476736,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 14198752,
+      "p2": 14202135,
+      "separation": 3383,
+      "value": 352.0,
+      "value_bits": 1135607808,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 14297224,
+      "p2": 14300624,
+      "separation": 3400,
+      "value": 356.0,
+      "value_bits": 1135738880,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 14398330,
+      "p2": 14400359,
+      "separation": 2029,
+      "value": 360.0,
+      "value_bits": 1135869952,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 14495509,
+      "p2": 14497900,
+      "separation": 2391,
+      "value": 364.0,
+      "value_bits": 1136001024,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 14599668,
+      "p2": 14601352,
+      "separation": 1684,
+      "value": 368.0,
+      "value_bits": 1136132096,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 14695368,
+      "p2": 14698467,
+      "separation": 3099,
+      "value": 372.0,
+      "value_bits": 1136263168,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 14792391,
+      "p2": 14793597,
+      "separation": 1206,
+      "value": 376.0,
+      "value_bits": 1136394240,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 14894517,
+      "p2": 14898065,
+      "separation": 3548,
+      "value": 180.0,
+      "value_bits": 1127481344,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 14993438,
+      "p2": 14994823,
+      "separation": 1385,
+      "value": 184.0,
+      "value_bits": 1127743488,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 15092388,
+      "p2": 15093806,
+      "separation": 1418,
+      "value": 188.0,
+      "value_bits": 1128005632,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 15185351,
+      "p2": 15186343,
+      "separation": 992,
+      "value": 192.0,
+      "value_bits": 1128267776,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 15286589,
+      "p2": 15289693,
+      "separation": 3104,
+      "value": 196.0,
+      "value_bits": 1128529920,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 15384770,
+      "p2": 15386004,
+      "separation": 1234,
+      "value": 200.0,
+      "value_bits": 1128792064,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 15487800,
+      "p2": 15487964,
+      "separation": 164,
+      "value": 204.0,
+      "value_bits": 1129054208,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 15581425,
+      "p2": 15584532,
+      "separation": 3107,
+      "value": 208.0,
+      "value_bits": 1129316352,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 15679441,
+      "p2": 15680348,
+      "separation": 907,
+      "value": 212.0,
+      "value_bits": 1129578496,
+      "kind": "equal_spike_pair"
+    },
+    {
+      "p1": 15782816,
+      "p2": 15785572,
+      "separation": 2756,
+      "value": 216.0,
+      "value_bits": 1129840640,
+      "kind": "equal_spike_pair"
+    }
+  ],
+  "negative_zones": [
+    {
+      "start": 60728,
+      "end": 64824,
+      "width": 4096,
+      "min_value": -62.688255310058594,
+      "max_value": -25.513023376464844,
+      "kind": "negative_window"
+    },
+    {
+      "start": 159032,
+      "end": 163128,
+      "width": 4096,
+      "min_value": -62.73365020751953,
+      "max_value": -24.955835342407227,
+      "kind": "negative_window"
+    },
+    {
+      "start": 257336,
+      "end": 261432,
+      "width": 4096,
+      "min_value": -62.777557373046875,
+      "max_value": -24.895423889160156,
+      "kind": "negative_window"
+    },
+    {
+      "start": 355640,
+      "end": 359736,
+      "width": 4096,
+      "min_value": -63.692710876464844,
+      "max_value": -25.136709213256836,
+      "kind": "negative_window"
+    },
+    {
+      "start": 453944,
+      "end": 458040,
+      "width": 4096,
+      "min_value": -62.19642639160156,
+      "max_value": -13.977788925170898,
+      "kind": "negative_window"
+    },
+    {
+      "start": 553272,
+      "end": 555320,
+      "width": 2048,
+      "min_value": -62.28606033325195,
+      "max_value": -26.359678268432617,
+      "kind": "negative_window"
+    },
+    {
+      "start": 650552,
+      "end": 654648,
+      "width": 4096,
+      "min_value": -62.403343200683594,
+      "max_value": -25.69571304321289,
+      "kind": "negative_window"
+    },
+    {
+      "start": 748856,
+      "end": 752952,
+      "width": 4096,
+      "min_value": -63.234519958496094,
+      "max_value": -25.809656143188477,
+      "kind": "negative_window"
+    },
+    {
+      "start": 847160,
+      "end": 851256,
+      "width": 4096,
+      "min_value": -62.42871856689453,
+      "max_value": -25.80512237548828,
+      "kind": "negative_window"
+    },
+    {
+      "start": 945464,
+      "end": 949560,
+      "width": 4096,
+      "min_value": -62.73923873901367,
+      "max_value": -22.369455337524414,
+      "kind": "negative_window"
+    },
+    {
+      "start": 1043768,
+      "end": 1047864,
+      "width": 4096,
+      "min_value": -64.24589538574219,
+      "max_value": -24.62859344482422,
+      "kind": "negative_window"
+    },
+    {
+      "start": 1143096,
+      "end": 1145144,
+      "width": 2048,
+      "min_value": -63.20478820800781,
+      "max_value": -25.85564613342285,
+      "kind": "negative_window"
+    },
+    {
+      "start": 1240376,
+      "end": 1244472,
+      "width": 4096,
+      "min_value": -63.15964126586914,
+      "max_value": -24.769527435302734,
+      "kind": "negative_window"
+    },
+    {
+      "start": 1338680,
+      "end": 1342776,
+      "width": 4096,
+      "min_value": -62.52363586425781,
+      "max_value": -24.845050811767578,
+      "kind": "negative_window"
+    },
+    {
+      "start": 1436984,
+      "end": 1441080,
+      "width": 4096,
+      "min_value": -63.248313903808594,
+      "max_value": -25.065488815307617,
+      "kind": "negative_window"
+    },
+    {
+      "start": 1535288,
+      "end": 1539384,
+      "width": 4096,
+      "min_value": -62.46715545654297,
+      "max_value": -25.758129119873047,
+      "kind": "negative_window"
+    },
+    {
+      "start": 1633592,
+      "end": 1637688,
+      "width": 4096,
+      "min_value": -62.19700241088867,
+      "max_value": -26.30512046813965,
+      "kind": "negative_window"
+    },
+    {
+      "start": 1731896,
+      "end": 1735992,
+      "width": 4096,
+      "min_value": -63.45510482788086,
+      "max_value": -22.50336265563965,
+      "kind": "negative_window"
+    },
+    {
+      "start": 1830200,
+      "end": 1834296,
+      "width": 4096,
+      "min_value": -63.0056266784668,
+      "max_value": -24.508562088012695,
+      "kind": "negative_window"
+    },
+    {
+      "start": 1928504,
+      "end": 1932600,
+      "width": 4096,
+      "min_value": -63.47274398803711,
+      "max_value": -25.42911148071289,
+      "kind": "negative_window"
+    },
+    {
+      "start": 2026808,
+      "end": 2030904,
+      "width": 4096,
+      "min_value": -63.72311019897461,
+      "max_value": -25.7647705078125,
+      "kind": "negative_window"
+    },
+    {
+      "start": 2126136,
+      "end": 2128184,
+      "width": 2048,
+      "min_value": -64.32173919677734,
+      "max_value": -25.189245223999023,
+      "kind": "negative_window"
+    },
+    {
+      "start": 2223416,
+      "end": 2227512,
+      "width": 4096,
+      "min_value": -62.64432144165039,
+      "max_value": -24.390689849853516,
+      "kind": "negative_window"
+    },
+    {
+      "start": 2321720,
+      "end": 2325816,
+      "width": 4096,
+      "min_value": -62.35762023925781,
+      "max_value": -25.50834846496582,
+      "kind": "negative_window"
+    },
+    {
+      "start": 2421944,
+      "end": 2422200,
+      "width": 256,
+      "min_value": -52.97215270996094,
+      "max_value": -42.691070556640625,
+      "kind": "negative_window"
+    },
+    {
+      "start": 2518328,
+      "end": 2522424,
+      "width": 4096,
+      "min_value": -63.014278411865234,
+      "max_value": -25.94869041442871,
+      "kind": "negative_window"
+    },
+    {
+      "start": 2616632,
+      "end": 2620728,
+      "width": 4096,
+      "min_value": -63.24879837036133,
+      "max_value": -25.38957977294922,
+      "kind": "negative_window"
+    },
+    {
+      "start": 2714936,
+      "end": 2719032,
+      "width": 4096,
+      "min_value": -62.85147476196289,
+      "max_value": -25.237695693969727,
+      "kind": "negative_window"
+    },
+    {
+      "start": 2813240,
+      "end": 2817336,
+      "width": 4096,
+      "min_value": -63.41144561767578,
+      "max_value": -25.27030372619629,
+      "kind": "negative_window"
+    },
+    {
+      "start": 2911544,
+      "end": 2915640,
+      "width": 4096,
+      "min_value": -62.872074127197266,
+      "max_value": -25.57941246032715,
+      "kind": "negative_window"
+    },
+    {
+      "start": 3010872,
+      "end": 3012920,
+      "width": 2048,
+      "min_value": -63.859432220458984,
+      "max_value": -25.527950286865234,
+      "kind": "negative_window"
+    },
+    {
+      "start": 3108152,
+      "end": 3112248,
+      "width": 4096,
+      "min_value": -63.470558166503906,
+      "max_value": -25.407407760620117,
+      "kind": "negative_window"
+    },
+    {
+      "start": 3206456,
+      "end": 3210552,
+      "width": 4096,
+      "min_value": -62.724090576171875,
+      "max_value": -26.031015396118164,
+      "kind": "negative_window"
+    },
+    {
+      "start": 3304760,
+      "end": 3308856,
+      "width": 4096,
+      "min_value": -63.521141052246094,
+      "max_value": -25.041656494140625,
+      "kind": "negative_window"
+    },
+    {
+      "start": 3403064,
+      "end": 3407160,
+      "width": 4096,
+      "min_value": -62.9431037902832,
+      "max_value": -25.49247169494629,
+      "kind": "negative_window"
+    },
+    {
+      "start": 3501368,
+      "end": 3505464,
+      "width": 4096,
+      "min_value": -63.527122497558594,
+      "max_value": -24.911258697509766,
+      "kind": "negative_window"
+    },
+    {
+      "start": 3600696,
+      "end": 3602744,
+      "width": 2048,
+      "min_value": -62.45687484741211,
+      "max_value": -24.66569709777832,
+      "kind": "negative_window"
+    },
+    {
+      "start": 3699512,
+      "end": 3700536,
+      "width": 1024,
+      "min_value": -61.39467239379883,
+      "max_value": -32.46916580200195,
+      "kind": "negative_window"
+    },
+    {
+      "start": 3796280,
+      "end": 3800376,
+      "width": 4096,
+      "min_value": -63.06395721435547,
+      "max_value": -25.822471618652344,
+      "kind": "negative_window"
+    },
+    {
+      "start": 3894584,
+      "end": 3898680,
+      "width": 4096,
+      "min_value": -62.93133544921875,
+      "max_value": -25.028715133666992,
+      "kind": "negative_window"
+    }
+  ],
+  "sha256": "6bbc48fe562330ac2936d55805c51912473481b47cbb4bf350aaf5981e8efc1c",
+  "file_bytes": 64000000
+}

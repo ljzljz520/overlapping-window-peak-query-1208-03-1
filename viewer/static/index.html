@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>压力波形 · 交叠选区查询器</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>压力波形 · 交叠选区查询器</h1>
+    <span class="sub" id="meta-line">loading track…</span>
+    <span class="badge" id="engine-badge"><span class="dot"></span>C RMQ 引擎就绪</span>
+    <span class="badge" id="lat-badge">拖拽 P95 —</span>
+  </header>
+
+  <div class="toolbar">
+    <div class="group">
+      <button id="btn-reset" title="回到完整 1600 万点全景">重置全景</button>
+      <button id="btn-zoom-out" title="缩小">－</button>
+      <button id="btn-zoom-in" title="放大">＋</button>
+    </div>
+    <div class="sep"></div>
+    <div class="group">
+      <span class="label">示例用例</span>
+      <button class="feature" id="btn-feature-spikes">两个同高尖峰</button>
+      <button class="feature" id="btn-feature-plateau">整段等高</button>
+      <button class="feature" id="btn-feature-negative">负值区间</button>
+    </div>
+    <div class="sep"></div>
+    <div class="group">
+      <button class="primary" id="btn-jump" disabled>跳转到首个峰值</button>
+      <button id="btn-clear">清除选区</button>
+    </div>
+  </div>
+
+  <div class="grid">
+    <section class="card">
+      <h2>压力波形（拖动选择区间，自动查询最高值与首个峰值点）</h2>
+      <div class="chart-shell">
+        <canvas id="main"></canvas>
+      </div>
+      <canvas id="mini"></canvas>
+      <div class="hint">
+        <kbd>左键拖动</kbd> 框选交叠区间 · <kbd>滚轮</kbd> 以光标为中心缩放 ·
+        <kbd>底部缩略图</kbd> 点击/拖动导航 · <kbd>Enter</kbd> 跳转到首个峰值 ·
+        <kbd>Esc</kbd> 清除选区。峰标为区间内<b style="color:var(--pink)">第一次达到最高值</b>的采样点（等高时取最左）。
+      </div>
+    </section>
+
+    <aside class="card readout">
+      <h2>查询结果</h2>
+      <dl>
+        <dt>选区 [l, r)</dt>
+        <dd id="rng">—</dd>
+        <dt>区间宽度</dt>
+        <dd id="width">—</dd>
+        <dt>区间最高值</dt>
+        <dd class="big" id="maxval">—</dd>
+        <dt>首个峰值采样点</dt>
+        <dd class="peak" id="peakidx">—</dd>
+        <dt>接口往返延迟</dt>
+        <dd class="lat" id="lat">—</dd>
+      </dl>
+      <div class="metric-row">
+        <div class="metric"><div class="k">最近 200 次拖拽 P95</div><div class="v" id="p95">—</div></div>
+        <div class="metric"><div class="k">查询计数</div><div class="v" id="qcount">0</div></div>
+        <div class="metric"><div class="k">当前视窗跨度</div><div class="v" id="span">—</div></div>
+      </div>
+      <div class="statusline" id="status">正在加载波形…</div>
+    </aside>
+  </div>
+
+  <footer>
+    样带：<code>data/pressure_f32.bin</code>（16,000,000 × float32，确定性种子可重放）·
+    查询集：<code>data/queries.bin</code>（400,000 条，宽度 17–4096）·
+    引擎：C 分块稀疏表 RMQ（块 64，首峰严格左优先），结果与逐段 NumPy <code>max/argmax</code> 全量一致。
+  </footer>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

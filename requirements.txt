@@ -1,0 +1,5 @@
+# Runtime dependencies for the Python tooling (oracle, benchmark, generator,
+# viewer server).  The query engine itself is pure C + ctypes and needs no
+# Python packages beyond the standard library; NumPy is only used by the
+# reference baseline / data generation / tests.
+numpy>=1.24
