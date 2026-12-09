@@ -1,0 +1,824 @@
+{
+  "name": "lab-bench-reservations-1m",
+  "n_reservations": 1000000,
+  "record_bytes": 40,
+  "layout": "soa",
+  "fields": [
+    "student",
+    "bench",
+    "submitted_start",
+    "submitted_end",
+    "actual_start",
+    "actual_end"
+  ],
+  "seed": 20261209,
+  "track_n_samples": 16000000,
+  "n_students": 10,
+  "n_benches": 10,
+  "n_bills_expected": 100,
+  "n_empty_reservations": 60310,
+  "expected_bills": [
+    {
+      "student": 0,
+      "bench": 0,
+      "duration": 155548,
+      "n_reservations": 10115,
+      "n_empty": 612,
+      "n_charged": 9503
+    },
+    {
+      "student": 0,
+      "bench": 1,
+      "duration": 155418,
+      "n_reservations": 10041,
+      "n_empty": 594,
+      "n_charged": 9447
+    },
+    {
+      "student": 0,
+      "bench": 2,
+      "duration": 155712,
+      "n_reservations": 9927,
+      "n_empty": 622,
+      "n_charged": 9305
+    },
+    {
+      "student": 0,
+      "bench": 3,
+      "duration": 155745,
+      "n_reservations": 9934,
+      "n_empty": 604,
+      "n_charged": 9330
+    },
+    {
+      "student": 0,
+      "bench": 4,
+      "duration": 155621,
+      "n_reservations": 10313,
+      "n_empty": 608,
+      "n_charged": 9705
+    },
+    {
+      "student": 0,
+      "bench": 5,
+      "duration": 155530,
+      "n_reservations": 10029,
+      "n_empty": 610,
+      "n_charged": 9419
+    },
+    {
+      "student": 0,
+      "bench": 6,
+      "duration": 155438,
+      "n_reservations": 9871,
+      "n_empty": 617,
+      "n_charged": 9254
+    },
+    {
+      "student": 0,
+      "bench": 7,
+      "duration": 155769,
+      "n_reservations": 10082,
+      "n_empty": 593,
+      "n_charged": 9489
+    },
+    {
+      "student": 0,
+      "bench": 8,
+      "duration": 155448,
+      "n_reservations": 10046,
+      "n_empty": 594,
+      "n_charged": 9452
+    },
+    {
+      "student": 0,
+      "bench": 9,
+      "duration": 155607,
+      "n_reservations": 9811,
+      "n_empty": 575,
+      "n_charged": 9236
+    },
+    {
+      "student": 1,
+      "bench": 0,
+      "duration": 155570,
+      "n_reservations": 10269,
+      "n_empty": 590,
+      "n_charged": 9679
+    },
+    {
+      "student": 1,
+      "bench": 1,
+      "duration": 155615,
+      "n_reservations": 10018,
+      "n_empty": 614,
+      "n_charged": 9404
+    },
+    {
+      "student": 1,
+      "bench": 2,
+      "duration": 155516,
+      "n_reservations": 9893,
+      "n_empty": 605,
+      "n_charged": 9288
+    },
+    {
+      "student": 1,
+      "bench": 3,
+      "duration": 155744,
+      "n_reservations": 10081,
+      "n_empty": 614,
+      "n_charged": 9467
+    },
+    {
+      "student": 1,
+      "bench": 4,
+      "duration": 155409,
+      "n_reservations": 10068,
+      "n_empty": 588,
+      "n_charged": 9480
+    },
+    {
+      "student": 1,
+      "bench": 5,
+      "duration": 155756,
+      "n_reservations": 9924,
+      "n_empty": 626,
+      "n_charged": 9298
+    },
+    {
+      "student": 1,
+      "bench": 6,
+      "duration": 155747,
+      "n_reservations": 9900,
+      "n_empty": 595,
+      "n_charged": 9305
+    },
+    {
+      "student": 1,
+      "bench": 7,
+      "duration": 155554,
+      "n_reservations": 9983,
+      "n_empty": 602,
+      "n_charged": 9381
+    },
+    {
+      "student": 1,
+      "bench": 8,
+      "duration": 155435,
+      "n_reservations": 10055,
+      "n_empty": 611,
+      "n_charged": 9444
+    },
+    {
+      "student": 1,
+      "bench": 9,
+      "duration": 155742,
+      "n_reservations": 10023,
+      "n_empty": 565,
+      "n_charged": 9458
+    },
+    {
+      "student": 2,
+      "bench": 0,
+      "duration": 155558,
+      "n_reservations": 9900,
+      "n_empty": 618,
+      "n_charged": 9282
+    },
+    {
+      "student": 2,
+      "bench": 1,
+      "duration": 155473,
+      "n_reservations": 10002,
+      "n_empty": 576,
+      "n_charged": 9426
+    },
+    {
+      "student": 2,
+      "bench": 2,
+      "duration": 155741,
+      "n_reservations": 9875,
+      "n_empty": 622,
+      "n_charged": 9253
+    },
+    {
+      "student": 2,
+      "bench": 3,
+      "duration": 155297,
+      "n_reservations": 9882,
+      "n_empty": 591,
+      "n_charged": 9291
+    },
+    {
+      "student": 2,
+      "bench": 4,
+      "duration": 155384,
+      "n_reservations": 10127,
+      "n_empty": 617,
+      "n_charged": 9510
+    },
+    {
+      "student": 2,
+      "bench": 5,
+      "duration": 155606,
+      "n_reservations": 9907,
+      "n_empty": 639,
+      "n_charged": 9268
+    },
+    {
+      "student": 2,
+      "bench": 6,
+      "duration": 155158,
+      "n_reservations": 9846,
+      "n_empty": 570,
+      "n_charged": 9276
+    },
+    {
+      "student": 2,
+      "bench": 7,
+      "duration": 155173,
+      "n_reservations": 9888,
+      "n_empty": 574,
+      "n_charged": 9314
+    },
+    {
+      "student": 2,
+      "bench": 8,
+      "duration": 155517,
+      "n_reservations": 10080,
+      "n_empty": 572,
+      "n_charged": 9508
+    },
+    {
+      "student": 2,
+      "bench": 9,
+      "duration": 155493,
+      "n_reservations": 9965,
+      "n_empty": 584,
+      "n_charged": 9381
+    },
+    {
+      "student": 3,
+      "bench": 0,
+      "duration": 155219,
+      "n_reservations": 10019,
+      "n_empty": 613,
+      "n_charged": 9406
+    },
+    {
+      "student": 3,
+      "bench": 1,
+      "duration": 155676,
+      "n_reservations": 9959,
+      "n_empty": 618,
+      "n_charged": 9341
+    },
+    {
+      "student": 3,
+      "bench": 2,
+      "duration": 155445,
+      "n_reservations": 10070,
+      "n_empty": 583,
+      "n_charged": 9487
+    },
+    {
+      "student": 3,
+      "bench": 3,
+      "duration": 155818,
+      "n_reservations": 9979,
+      "n_empty": 552,
+      "n_charged": 9427
+    },
+    {
+      "student": 3,
+      "bench": 4,
+      "duration": 155695,
+      "n_reservations": 10106,
+      "n_empty": 650,
+      "n_charged": 9456
+    },
+    {
+      "student": 3,
+      "bench": 5,
+      "duration": 155584,
+      "n_reservations": 10024,
+      "n_empty": 601,
+      "n_charged": 9423
+    },
+    {
+      "student": 3,
+      "bench": 6,
+      "duration": 155795,
+      "n_reservations": 10005,
+      "n_empty": 596,
+      "n_charged": 9409
+    },
+    {
+      "student": 3,
+      "bench": 7,
+      "duration": 155826,
+      "n_reservations": 10080,
+      "n_empty": 599,
+      "n_charged": 9481
+    },
+    {
+      "student": 3,
+      "bench": 8,
+      "duration": 155780,
+      "n_reservations": 9989,
+      "n_empty": 614,
+      "n_charged": 9375
+    },
+    {
+      "student": 3,
+      "bench": 9,
+      "duration": 155672,
+      "n_reservations": 9878,
+      "n_empty": 579,
+      "n_charged": 9299
+    },
+    {
+      "student": 4,
+      "bench": 0,
+      "duration": 155749,
+      "n_reservations": 9972,
+      "n_empty": 605,
+      "n_charged": 9367
+    },
+    {
+      "student": 4,
+      "bench": 1,
+      "duration": 155590,
+      "n_reservations": 9972,
+      "n_empty": 574,
+      "n_charged": 9398
+    },
+    {
+      "student": 4,
+      "bench": 2,
+      "duration": 155095,
+      "n_reservations": 10063,
+      "n_empty": 597,
+      "n_charged": 9466
+    },
+    {
+      "student": 4,
+      "bench": 3,
+      "duration": 155614,
+      "n_reservations": 9844,
+      "n_empty": 598,
+      "n_charged": 9246
+    },
+    {
+      "student": 4,
+      "bench": 4,
+      "duration": 155754,
+      "n_reservations": 9975,
+      "n_empty": 604,
+      "n_charged": 9371
+    },
+    {
+      "student": 4,
+      "bench": 5,
+      "duration": 155339,
+      "n_reservations": 9896,
+      "n_empty": 564,
+      "n_charged": 9332
+    },
+    {
+      "student": 4,
+      "bench": 6,
+      "duration": 155581,
+      "n_reservations": 9971,
+      "n_empty": 604,
+      "n_charged": 9367
+    },
+    {
+      "student": 4,
+      "bench": 7,
+      "duration": 155345,
+      "n_reservations": 9784,
+      "n_empty": 595,
+      "n_charged": 9189
+    },
+    {
+      "student": 4,
+      "bench": 8,
+      "duration": 155609,
+      "n_reservations": 10156,
+      "n_empty": 640,
+      "n_charged": 9516
+    },
+    {
+      "student": 4,
+      "bench": 9,
+      "duration": 155532,
+      "n_reservations": 10011,
+      "n_empty": 613,
+      "n_charged": 9398
+    },
+    {
+      "student": 5,
+      "bench": 0,
+      "duration": 155680,
+      "n_reservations": 9946,
+      "n_empty": 575,
+      "n_charged": 9371
+    },
+    {
+      "student": 5,
+      "bench": 1,
+      "duration": 155539,
+      "n_reservations": 9911,
+      "n_empty": 636,
+      "n_charged": 9275
+    },
+    {
+      "student": 5,
+      "bench": 2,
+      "duration": 155709,
+      "n_reservations": 10138,
+      "n_empty": 598,
+      "n_charged": 9540
+    },
+    {
+      "student": 5,
+      "bench": 3,
+      "duration": 155551,
+      "n_reservations": 9965,
+      "n_empty": 564,
+      "n_charged": 9401
+    },
+    {
+      "student": 5,
+      "bench": 4,
+      "duration": 155597,
+      "n_reservations": 9908,
+      "n_empty": 609,
+      "n_charged": 9299
+    },
+    {
+      "student": 5,
+      "bench": 5,
+      "duration": 155178,
+      "n_reservations": 9895,
+      "n_empty": 579,
+      "n_charged": 9316
+    },
+    {
+      "student": 5,
+      "bench": 6,
+      "duration": 155501,
+      "n_reservations": 10006,
+      "n_empty": 572,
+      "n_charged": 9434
+    },
+    {
+      "student": 5,
+      "bench": 7,
+      "duration": 155751,
+      "n_reservations": 10008,
+      "n_empty": 576,
+      "n_charged": 9432
+    },
+    {
+      "student": 5,
+      "bench": 8,
+      "duration": 155330,
+      "n_reservations": 10055,
+      "n_empty": 605,
+      "n_charged": 9450
+    },
+    {
+      "student": 5,
+      "bench": 9,
+      "duration": 155623,
+      "n_reservations": 10093,
+      "n_empty": 625,
+      "n_charged": 9468
+    },
+    {
+      "student": 6,
+      "bench": 0,
+      "duration": 155756,
+      "n_reservations": 10024,
+      "n_empty": 584,
+      "n_charged": 9440
+    },
+    {
+      "student": 6,
+      "bench": 1,
+      "duration": 155402,
+      "n_reservations": 10127,
+      "n_empty": 586,
+      "n_charged": 9541
+    },
+    {
+      "student": 6,
+      "bench": 2,
+      "duration": 155812,
+      "n_reservations": 10017,
+      "n_empty": 661,
+      "n_charged": 9356
+    },
+    {
+      "student": 6,
+      "bench": 3,
+      "duration": 155288,
+      "n_reservations": 9974,
+      "n_empty": 645,
+      "n_charged": 9329
+    },
+    {
+      "student": 6,
+      "bench": 4,
+      "duration": 155458,
+      "n_reservations": 10059,
+      "n_empty": 614,
+      "n_charged": 9445
+    },
+    {
+      "student": 6,
+      "bench": 5,
+      "duration": 155422,
+      "n_reservations": 9841,
+      "n_empty": 564,
+      "n_charged": 9277
+    },
+    {
+      "student": 6,
+      "bench": 6,
+      "duration": 155596,
+      "n_reservations": 9845,
+      "n_empty": 587,
+      "n_charged": 9258
+    },
+    {
+      "student": 6,
+      "bench": 7,
+      "duration": 155355,
+      "n_reservations": 10080,
+      "n_empty": 630,
+      "n_charged": 9450
+    },
+    {
+      "student": 6,
+      "bench": 8,
+      "duration": 155419,
+      "n_reservations": 10076,
+      "n_empty": 617,
+      "n_charged": 9459
+    },
+    {
+      "student": 6,
+      "bench": 9,
+      "duration": 155586,
+      "n_reservations": 10161,
+      "n_empty": 598,
+      "n_charged": 9563
+    },
+    {
+      "student": 7,
+      "bench": 0,
+      "duration": 155445,
+      "n_reservations": 10002,
+      "n_empty": 610,
+      "n_charged": 9392
+    },
+    {
+      "student": 7,
+      "bench": 1,
+      "duration": 155726,
+      "n_reservations": 9835,
+      "n_empty": 598,
+      "n_charged": 9237
+    },
+    {
+      "student": 7,
+      "bench": 2,
+      "duration": 155624,
+      "n_reservations": 9798,
+      "n_empty": 571,
+      "n_charged": 9227
+    },
+    {
+      "student": 7,
+      "bench": 3,
+      "duration": 155548,
+      "n_reservations": 10142,
+      "n_empty": 610,
+      "n_charged": 9532
+    },
+    {
+      "student": 7,
+      "bench": 4,
+      "duration": 155566,
+      "n_reservations": 9841,
+      "n_empty": 588,
+      "n_charged": 9253
+    },
+    {
+      "student": 7,
+      "bench": 5,
+      "duration": 155706,
+      "n_reservations": 9984,
+      "n_empty": 615,
+      "n_charged": 9369
+    },
+    {
+      "student": 7,
+      "bench": 6,
+      "duration": 155784,
+      "n_reservations": 9916,
+      "n_empty": 603,
+      "n_charged": 9313
+    },
+    {
+      "student": 7,
+      "bench": 7,
+      "duration": 155552,
+      "n_reservations": 9818,
+      "n_empty": 607,
+      "n_charged": 9211
+    },
+    {
+      "student": 7,
+      "bench": 8,
+      "duration": 155643,
+      "n_reservations": 10098,
+      "n_empty": 615,
+      "n_charged": 9483
+    },
+    {
+      "student": 7,
+      "bench": 9,
+      "duration": 155873,
+      "n_reservations": 9961,
+      "n_empty": 601,
+      "n_charged": 9360
+    },
+    {
+      "student": 8,
+      "bench": 0,
+      "duration": 155702,
+      "n_reservations": 10140,
+      "n_empty": 618,
+      "n_charged": 9522
+    },
+    {
+      "student": 8,
+      "bench": 1,
+      "duration": 155575,
+      "n_reservations": 10040,
+      "n_empty": 631,
+      "n_charged": 9409
+    },
+    {
+      "student": 8,
+      "bench": 2,
+      "duration": 155788,
+      "n_reservations": 10000,
+      "n_empty": 580,
+      "n_charged": 9420
+    },
+    {
+      "student": 8,
+      "bench": 3,
+      "duration": 155486,
+      "n_reservations": 10117,
+      "n_empty": 633,
+      "n_charged": 9484
+    },
+    {
+      "student": 8,
+      "bench": 4,
+      "duration": 155365,
+      "n_reservations": 10123,
+      "n_empty": 625,
+      "n_charged": 9498
+    },
+    {
+      "student": 8,
+      "bench": 5,
+      "duration": 155631,
+      "n_reservations": 9997,
+      "n_empty": 594,
+      "n_charged": 9403
+    },
+    {
+      "student": 8,
+      "bench": 6,
+      "duration": 155150,
+      "n_reservations": 10171,
+      "n_empty": 599,
+      "n_charged": 9572
+    },
+    {
+      "student": 8,
+      "bench": 7,
+      "duration": 155599,
+      "n_reservations": 10059,
+      "n_empty": 624,
+      "n_charged": 9435
+    },
+    {
+      "student": 8,
+      "bench": 8,
+      "duration": 155668,
+      "n_reservations": 10110,
+      "n_empty": 644,
+      "n_charged": 9466
+    },
+    {
+      "student": 8,
+      "bench": 9,
+      "duration": 155471,
+      "n_reservations": 9844,
+      "n_empty": 614,
+      "n_charged": 9230
+    },
+    {
+      "student": 9,
+      "bench": 0,
+      "duration": 155271,
+      "n_reservations": 10096,
+      "n_empty": 611,
+      "n_charged": 9485
+    },
+    {
+      "student": 9,
+      "bench": 1,
+      "duration": 155418,
+      "n_reservations": 10141,
+      "n_empty": 625,
+      "n_charged": 9516
+    },
+    {
+      "student": 9,
+      "bench": 2,
+      "duration": 155745,
+      "n_reservations": 10136,
+      "n_empty": 633,
+      "n_charged": 9503
+    },
+    {
+      "student": 9,
+      "bench": 3,
+      "duration": 155853,
+      "n_reservations": 9957,
+      "n_empty": 597,
+      "n_charged": 9360
+    },
+    {
+      "student": 9,
+      "bench": 4,
+      "duration": 155790,
+      "n_reservations": 9984,
+      "n_empty": 601,
+      "n_charged": 9383
+    },
+    {
+      "student": 9,
+      "bench": 5,
+      "duration": 155705,
+      "n_reservations": 10035,
+      "n_empty": 584,
+      "n_charged": 9451
+    },
+    {
+      "student": 9,
+      "bench": 6,
+      "duration": 155852,
+      "n_reservations": 9944,
+      "n_empty": 600,
+      "n_charged": 9344
+    },
+    {
+      "student": 9,
+      "bench": 7,
+      "duration": 155710,
+      "n_reservations": 9978,
+      "n_empty": 599,
+      "n_charged": 9379
+    },
+    {
+      "student": 9,
+      "bench": 8,
+      "duration": 155776,
+      "n_reservations": 9918,
+      "n_empty": 623,
+      "n_charged": 9295
+    },
+    {
+      "student": 9,
+      "bench": 9,
+      "duration": 155822,
+      "n_reservations": 10078,
+      "n_empty": 631,
+      "n_charged": 9447
+    }
+  ],
+  "sha256": "30c04f76ea1cb9be656aef22dcaa3a82f30cb741f018b96dd6c14540a8940c85",
+  "file_bytes": 40000000
+}

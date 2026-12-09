@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>实验课占台结算 · 账页</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>实验课占台结算 · 账页</h1>
+    <span class="sub" id="ledger-meta">loading ledger…</span>
+    <span class="badge" id="ledger-badge"><span class="dot"></span>结算账本就绪</span>
+    <span class="badge" id="edit-badge">改动到账 P95 —</span>
+    <span class="badge link"><a href="/">← 波形查询器</a></span>
+  </header>
+
+  <div class="toolbar">
+    <div class="group">
+      <span class="label">账单</span>
+      <span class="metric-inline">总时长 <strong id="total-duration">—</strong> 采样点</span>
+      <span class="metric-inline">账单数 <strong id="bill-count">—</strong></span>
+    </div>
+    <div class="sep"></div>
+    <div class="group">
+      <span class="label">筛选学生</span>
+      <select id="student-filter"><option value="">全部</option></select>
+      <span class="label">台架</span>
+      <select id="bench-filter"><option value="">全部</option></select>
+    </div>
+    <div class="sep"></div>
+    <div class="group">
+      <button id="btn-reload">重读账本</button>
+      <input id="q" type="search" placeholder="搜索 学生/台架 编号" style="width:160px">
+    </div>
+  </div>
+
+  <div class="grid ledger-grid">
+    <section class="card">
+      <h2>全班账单（每行一名学生 × 一台台架，按时长排序）</h2>
+      <div class="table-shell">
+        <table class="bills" id="bill-table">
+          <thead>
+            <tr>
+              <th>学生</th><th>台架</th><th class="num">实占时长（采样点）</th>
+              <th class="num">预约数</th><th class="num">空预约</th><th class="num">计费预约</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="hint">时长＝该学生在该台架全部“非空实测加载区间”的<b>并集</b>；重叠预约只计一次，空预约不扣款。</div>
+    </section>
+
+    <aside class="card readout">
+      <h2>单账下钻</h2>
+      <dl>
+        <dt>当前账单</dt><dd id="drill-key">—</dd>
+        <dt>并集时长</dt><dd class="big" id="drill-duration">—</dd>
+        <dt>预约 / 空 / 计费</dt><dd id="drill-counts">—</dd>
+      </dl>
+      <div class="confirm-box">
+        <div class="confirm-title">教师用压力波形确认实际加载起止点：</div>
+        <div class="confirm-fields">
+          <label>预约编号 <input id="cf-record" type="number" min="0" step="1"></label>
+          <label>加载起点 <input id="cf-start" type="number" min="0" step="1"></label>
+          <label>加载终点 <input id="cf-end" type="number" min="0" step="1"></label>
+        </div>
+        <div class="group">
+          <button class="primary" id="btn-confirm">确认并重算账单</button>
+          <button id="btn-blank">确认空预约（不加载）</button>
+        </div>
+        <div class="statusline" id="confirm-status">选择一张账单后，点选该账单下的一条预约填入起止点。</div>
+        <div class="chart-shell small">
+          <canvas id="wave"></canvas>
+        </div>
+        <div class="hint">波形来自 <code>/api/render</code>：拖动查看不影响费用；只有确认写入的实测区间进入账单。</div>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    账本：<code>data/reservations.bin</code>（SoA，1,000,000 预约 × 40B）·
+    结算内核：C 基数排序 + 分组并集（4 线程冷开）·
+    账页接口：<code>/api/settlement/bills</code>、<code>/confirm</code>、<code>/bill</code>。
+  </footer>
+</div>
+<script src="/settlement.js"></script>
+</body>
+</html>

@@ -1,20 +1,31 @@
-"""pressure_rmq: overlapping interval maximum / first-argmax query engine.
+"""pressure_rmq: overlapping interval maximum / first-argmax query engine,
+plus the lab-bench occupancy settlement ledger.
 
-Public entry point: :class:`RMQEngine`.
+Public entry points:
+  * :class:`RMQEngine` — pressure-waveform range-max queries over float32.
+  * :class:`ReservationStore`, :class:`Ledger` — lab-bench billing.
 
-The engine is a small C shared library (``src/rmq_engine.c``) built on demand
-into ``build/librmq.so``.  It uses a block sparse table and matches NumPy
-semantics exactly: ``value = a[l:r].max()`` and
-``index = l + int(np.argmax(a[l:r]))`` (first occurrence of the maximum).
+The engines are small C shared libraries (``src/rmq_engine.c``,
+``src/settlement.c``) built on demand into ``build/``.
 """
 
 from .engine import RMQEngine, build_library, default_track_path, default_query_path
+from .settlement import (
+    Bill, Ledger, ReservationStore, build_library as build_settlement_library,
+    load_reservations, union_len,
+)
 
 __all__ = [
     "RMQEngine",
     "build_library",
     "default_track_path",
     "default_query_path",
+    "Bill",
+    "Ledger",
+    "ReservationStore",
+    "build_settlement_library",
+    "load_reservations",
+    "union_len",
 ]
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
